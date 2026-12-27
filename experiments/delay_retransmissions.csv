@@ -1,0 +1,10 @@
+label,run,client_retrans,server_retrans
+delay_0,1,0,0
+delay_50,1,0,0
+delay_100,1,0,0
+delay_0,2,0,0
+delay_50,2,0,0
+delay_100,2,0,0
+delay_0,3,0,0
+delay_50,3,0,0
+delay_100,3,0,0

@@ -1,0 +1,5 @@
+run,valid,trunk_cut_sim_time,first_reply_sim_time_est,outage_s_est,pings_lost,note
+1,yes,,,,5,"cut time not legible in the recording; loss count only"
+2,no,00:37:20,,,9,"excluded: simulator clock jumped 24 h at host midnight during the outage; router also returned host unreachable"
+3,yes,24:39:30,24:40:01,31,5,"first reply counted back at 1 reply per second from the clock in the final screenshot"
+4,yes,24:41:59,24:42:29,30,5,"same method as run 3"

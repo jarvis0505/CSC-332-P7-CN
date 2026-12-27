@@ -1,0 +1,13 @@
+label,run,client_retrans,server_retrans
+plain_0ms,1,0,0
+tls_0ms,1,1,0
+plain_50ms,1,0,0
+tls_50ms,1,0,0
+plain_0ms,2,0,0
+tls_0ms,2,0,1
+plain_50ms,2,0,0
+tls_50ms,2,0,0
+plain_0ms,3,0,0
+tls_0ms,3,0,0
+plain_50ms,3,0,0
+tls_50ms,3,0,0

@@ -1,0 +1,10 @@
+label,run,client_retrans,server_retrans
+loss_0,1,0,0
+loss_5,1,6,5
+loss_10,1,22,16
+loss_0,2,0,0
+loss_5,2,7,12
+loss_10,2,15,13
+loss_0,3,0,0
+loss_5,3,12,11
+loss_10,3,19,21
